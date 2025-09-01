@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Cambridge City</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#description">Deskripsi</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#population">Jumlah Penduduk</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#subdistrict">Kecamatan</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#website">Website</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#image">Foto & Video</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <main class="container mt-4">
+        <!-- Title -->
+        <div class="alert alert-primary" role="alert">
+            <h2>Cambridge City</h2>
+            <h4>Cambridgeshire County Council, United Kingdom</h4>
+        </div>
+
+        <!-- Description -->
+        <div class="card" id="description">
+            <div class="card-header">
+                Deskripsi
+            </div>
+            <div class="card-body">
+                <p class="card-text">Kota Cambridge adalah sebuah kota bersejarah di Inggris Timur yang terletak di
+                    dalam wilayah Cambridgeshire. Kota ini terkenal di dunia karena menjadi lokasi berdirinya University
+                    of Cambridge, salah satu universitas tertua dan paling bergengsi di dunia yang berdiri sejak abad
+                    ke-13. Kehadiran universitas tersebut membentuk identitas kota, baik dari segi arsitektur, kehidupan
+                    sosial, maupun perkembangan ilmu pengetahuan. Cambridge memiliki banyak bangunan bersejarah bergaya
+                    gotik dan klasik, seperti Kings College Chapel yang menjadi ikon kota, serta berbagai perpustakaan,
+                    museum, dan teater yang mencerminkan tradisi akademik dan budaya yang kuat.</p>
+                <p class="card-text">Selain dikenal sebagai pusat pendidikan, Cambridge juga berkembang sebagai kota
+                    modern dengan ekonomi yang ditopang oleh sektor teknologi, penelitian, dan inovasi. Kawasan yang
+                    dikenal sebagai Silicon Fen di sekitar Cambridge menjadi rumah bagi berbagai perusahaan teknologi
+                    dan bioteknologi, menjadikan kota ini salah satu pusat inovasi utama di Inggris. Kehidupan
+                    masyarakat Cambridge juga ditunjang oleh keindahan alam seperti Sungai Cam, taman kota, dan jalur
+                    hijau yang mendukung suasana tenang serta ramah bagi pejalan kaki maupun pesepeda. Kombinasi antara
+                    sejarah, pendidikan, teknologi, dan lingkungan menjadikan Cambridge sebagai kota yang unik sekaligus
+                    berpengaruh di tingkat nasional maupun internasional.</p>
+            </div>
+        </div>
+
+        <!-- Population -->
+        <div class="card mt-4" id="population">
+            <div class="card-header">
+                Jumlah Penduduk
+            </div>
+            <div class="card-body">
+                <table class="table table-striped table-bordered">
+                    <tr>
+                        <th>No</th>
+                        <th>Jenis Kelamin</th>
+                        <th>Jumlah</th>
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td>Laki-laki</td>
+                        <td>76.628 jiwa</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Perempuan</td>
+                        <td>76.194 jiwa</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Total</td>
+                        <td>152.822 jiwa</td>
+                    </tr>
+
+                </table>
+            </div>
+        </div>
+
+        <!-- Subdistrict -->
+        <div class="card mt-4" id="subdistrict">
+            <div class="card-header">
+                Kecamatan
+            </div>
+            <div class="card-body">
+                <ul>
+            <li>Abbey</li>
+            <li>Arbury</li>
+            <li>Castle</li>
+            <li>Cherry Hinton</li>
+            <li>Coleridge</li>
+            <li>East Chesterton</li>
+            <li>Kings Hedges</li>
+            <li>Market</li>
+            <li>Newnham</li>
+            <li>Petersfield</li>
+            <li>Queen Ediths</li>
+            <li>Romsey</li>
+            <li>Trumpington</li>
+            <li>West Chesterton</li>
+            </ul>
+            </div>
+        </div>
+
+        <!-- Link Website -->
+        <div class="card mt-4" id="website">
+            <div class="card-header">
+                Website
+            </div>
+            <div class="card-body">
+                <a href="https://www.visitcambridge.org/" target="_blank" rel="noopener noreferrer"
+            title="Klik untuk membuka website">Website Resmi Kota Cambridge</a>
+        </div>
+        </div>
+
+        <!-- Image & Video -->
+        <div class="card mt-4" id="image">
+            <div class="card-header">
+                Foto & Video
+            </div>
+            <div class="card-body">
+                <img src="KingsCollegeChapelWest.jpg" alt="" height="500px" title="King College Cambridge">
+
+                <br><br>
+
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/BGqnNNa5o1w?si=Q0ZhZk4TNxBUveW5"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>  
+        
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
